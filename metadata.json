@@ -1,0 +1,7 @@
+{
+  "name": "Ameen Sovereign OS v8.5",
+  "description": "Sovereign AI with 3-layer memory, Vertex Search, and HIPAA/ISO 27001 compliance.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
